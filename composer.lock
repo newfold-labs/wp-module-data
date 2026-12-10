@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "8617cbcd2b646af39bfba5308bd313e2",
+    "content-hash": "f6770cd5f6a5b7a085aed2bf35cb3e4b",
     "packages": [
         {
             "name": "doctrine/inflector",
@@ -7484,15 +7484,15 @@
         },
         {
             "name": "wp-plugin/jetpack",
-            "version": "16.4",
+            "version": "16.5",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/jetpack/",
-                "reference": "tags/16.4"
+                "reference": "tags/16.5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/jetpack.16.4.zip"
+                "url": "https://downloads.wordpress.org/plugin/jetpack.16.5.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -7504,14 +7504,14 @@
                     "name": "Automattic"
                 }
             ],
-            "description": "Connect ChatGPT, Claude, or another AI agent to your site. Plus backup, malware scan, firewall, stats, CDN, and SEO tools in one plugin.",
+            "description": "The lean, all-in-one WordPress plugin. Work with any AI agent, including ChatGPT and Claude. Plus backup, malware scan, firewall, stats, CDN, and SEO.",
             "homepage": "https://jetpack.com",
             "support": {
                 "changelog": "https://wordpress.org/plugins/jetpack/#developers",
                 "issues": "https://wordpress.org/support/plugin/jetpack",
                 "source": "https://plugins.svn.wordpress.org/jetpack"
             },
-            "time": "2026-11-03T17:46:49+00:00"
+            "time": "2026-12-09T20:35:35+00:00"
         },
         {
             "name": "wp-plugin/woocommerce",
