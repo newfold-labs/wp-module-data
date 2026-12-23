@@ -7479,15 +7479,15 @@
         },
         {
             "name": "wp-plugin/jetpack",
-            "version": "16.5.2",
+            "version": "16.5.3",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/jetpack/",
-                "reference": "tags/16.5.2"
+                "reference": "tags/16.5.3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/jetpack.16.5.2.zip"
+                "url": "https://downloads.wordpress.org/plugin/jetpack.16.5.3.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -7506,7 +7506,7 @@
                 "issues": "https://wordpress.org/support/plugin/jetpack",
                 "source": "https://plugins.svn.wordpress.org/jetpack"
             },
-            "time": "2026-12-21T23:55:34+00:00"
+            "time": "2026-12-22T19:30:31+00:00"
         },
         {
             "name": "wp-plugin/woocommerce",
