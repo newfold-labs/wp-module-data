@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "14ada34a625a799b53caea5cb1812297",
+    "content-hash": "0b9ba58ceb533ce075b42e9146b35880",
     "packages": [
         {
             "name": "doctrine/inflector",
@@ -7541,15 +7541,15 @@
         },
         {
             "name": "wp-plugin/woocommerce-payments",
-            "version": "11.3.1",
+            "version": "11.3.2",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/woocommerce-payments/",
-                "reference": "tags/11.3.1"
+                "reference": "tags/11.3.2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/woocommerce-payments.11.3.1.zip"
+                "url": "https://downloads.wordpress.org/plugin/woocommerce-payments.11.3.2.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -7568,7 +7568,7 @@
                 "issues": "https://wordpress.org/support/plugin/woocommerce-payments",
                 "source": "https://plugins.svn.wordpress.org/woocommerce-payments"
             },
-            "time": "2026-12-10T18:50:36+00:00"
+            "time": "2026-12-31T02:35:26+00:00"
         },
         {
             "name": "wp-theme/twentytwentyfive",
